@@ -5,6 +5,7 @@
 - In the issue :
     - Describe the error, your device brand and model, and how to reproduce the bug.
     - Attach the log file
+      
       Log file can be found at `(Internal Storage)/Android/data/id.psw.vshlauncher/logs.txt`,
     - Optionaly, you can attach an additional logcat file and screen capture if available.
 
