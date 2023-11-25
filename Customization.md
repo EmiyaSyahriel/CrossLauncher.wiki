@@ -20,6 +20,9 @@ these supported prefixes (further written as `${PREFIX}`, sorted by load priorit
 - `/storage/emulated/0/Android/data/id.psw.vshlauncher/files`
 - `/sdcard/Android/data/id.psw.vshlauncher/files` **(on lower Android version)**
 - `/storage/XXXX-XXXX/Android/data/id.psw.vshlauncher/files` **(If external storage access is granted)**
+- `/storage/emulated/0/Android/data/id.psw.vshlauncher.dexfw/files` **(Action Build version)**
+- `/sdcard/Android/data/id.psw.vshlauncher.dexfw/files` **(Action Build version, on lower Android version)**
+- `/storage/XXXX-XXXX/Android/data/id.psw.vshlauncher.dexfw/files` **(Action Build version, If external storage access is granted)**
 
 ### Launcher
 #### Launcher font
