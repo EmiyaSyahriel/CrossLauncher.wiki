@@ -12,6 +12,7 @@ git clone --recurse-submodules https://github.com/EmiyaSyahriel/CrossLauncher.gi
   - Select CrossLauncher repo in `Your Repositories`
     or use your repo URL
 > Warning : If you plan to build the app directly using Android machine, some Git GUI like MGit did not immediately initialize submodules, you should use it only after you clone the repo using command line.
+
 The source code is now ready, you can build it and test it your self.
 
 ### For Contribution Work
