@@ -37,6 +37,8 @@ git clone --recurse-submodules https://git@github.com:{your-username}/CrossLaunc
         - If it is approved, the change will be merged to the main repository, Congratulations!
         - If it is not approved, unless the change is declined entirely, made some change according to the review note and try again.
 
+> Note : If you edit any text resource file located in `launcher_app/src/main/cpp/res`, run gradle task `:launcher_app:generateEmbeddedNativeSource` to include the change to the source code since these files were all embedded into source code
+
 ## Building
 Compile the app and install to device.
 
@@ -85,6 +87,7 @@ adb install ./launcher_app/build/outputs/apk/dex/launcher_app-debug.apk
 ```bash
 adb install ./launcher_app/build/outputs/apk/dex/launcher_app-dex.apk
 ```
+> Note : On Windows, instead of `./gradlew`, you can just type `gradlew` or `gradlew.bat`
 
 ### Using [AndroidIDE](https://androidide.com/docs/installation/) 
 Directly building on Android device without PC. But as of writing, this IDE is in beta and have no Kotlin LSP yet, therefore no auto-completion and reference finding yet. This app requires big resources (such as CPU, Storage and RAM).
