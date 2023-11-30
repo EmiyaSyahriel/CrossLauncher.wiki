@@ -2,11 +2,11 @@
 This is the process to download the source code from GitHub to your machine, and to contribute changes.
 
 ### Build-only
-- Using git command line 
+- Using git command line (make sure you have git command line installed)
 ```bash
 git clone --recurse-submodules https://github.com/EmiyaSyahriel/CrossLauncher.git
 ```
-- Using GitHub Desktop
+- Using [GitHub Desktop](https://desktop.github.com/)
   - Expand the Repository List (click `Current Repository` at top left)
   - Click `Add` Button → `Clone Repository`
   - Select CrossLauncher repo in `Your Repositories`
@@ -22,7 +22,7 @@ The source code is now ready, you can build it and test it your self.
 ```bash
 git clone --recurse-submodules https://git@github.com:{your-username}/CrossLauncher
 ```
-  - Using GitHub Desktop
+  - Using [GitHub Desktop](https://desktop.github.com/)
     - Expand the Repository List (click `Current Repository` at top left)
     - Click `Add` Button → `Clone Repository`
     - Select CrossLauncher repo in `Your Repositories`
@@ -86,7 +86,14 @@ adb install ./launcher_app/build/outputs/apk/dex/launcher_app-dex.apk
 ```
 
 ### Using [AndroidIDE](https://androidide.com/docs/installation/) 
-Directly building on Android device without PC. But as of writing, this IDE is in beta and have no Kotlin LSP yet, therefore no auto-completion and reference finding yet.
+Directly building on Android device without PC. But as of writing, this IDE is in beta and have no Kotlin LSP yet, therefore no auto-completion and reference finding yet. This app requires big resources (such as CPU, Storage and RAM).
+The minimum requirements for device to build CrossLauncher using AndroidIDE is:
+- RAM at least 4GB
+- Storage at least 1GB (4GB including entire AndroidIDE + AndroidIDE-NDK package)
+- eMMC is fine, UFS3.0 just gives slight building performance boost building CrossLauncher (about ~10%).
+- ARM 64bit / aarch64 CPU, Snapdragon 625 or higher.
+- Android 8 or newer
+
 #### Prerequisites
 - AndroidIDE (any latest version, tested on 2.5.3-beta)
 - AndroidIDE-NDK r21e or newer (installation [here](https://github.com/MrIkso/AndroidIDE-NDK), info about it [here](https://github.com/AndroidIDEOfficial/AndroidIDE/issues/162))
