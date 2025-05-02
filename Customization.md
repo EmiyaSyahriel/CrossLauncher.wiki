@@ -24,6 +24,19 @@ these supported prefixes (further written as `${PREFIX}`, sorted by load priorit
 - `/sdcard/Android/data/id.psw.vshlauncher.dexfw/files` **(Action Build version, on lower Android version)**
 - `/storage/XXXX-XXXX/Android/data/id.psw.vshlauncher.dexfw/files` **(Action Build version, If external storage access is granted)**
 
+> [!IMPORTANT]
+>
+> As of Android 12, the customization folder can't be normally accessed by third party apps
+> due to security restriction enforced by the Android OS itself (unless the OS is rooted), 
+> this limits the access to the folder to only :
+> - CrossLauncher itself
+> - USB MTP Mode
+> - ADB ( Android debugging bridge ), which to an extent, [Shizuku](https://shizuku.rikka.app/)
+>   - You can use Shizuku API in some File Managers, which would allow access to the folder
+> - Android's Internal File Manager ( on most devices can only be accessed using this [Files](https://play.google.com/store/apps/details?id=com.marc.files) shortcut app )
+>
+> Therefore, to do a customization without an external device, I recommend to use the XPKG method ( which is managed by the CrossLauncher itself ), using Android's Internal File Manager, or using Shizuku.
+
 ### Launcher
 #### Launcher font
 - at `${PREFIX}/dev_flash/data/font/VSH-CustomFont.ttf`
